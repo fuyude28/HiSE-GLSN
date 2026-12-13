@@ -1,0 +1,26 @@
+{
+  "graph": "HiSN",
+  "model": "HiGE",
+  "ap": 0.9091758237977372,
+  "roc_auc": 0.9337,
+  "mrr": 0.5467956460403269,
+  "hits_at_1": 0.33,
+  "hits_at_5": 0.87,
+  "hits_at_10": 0.91,
+  "fold": 0,
+  "learners": 4,
+  "epochs": 15,
+  "directed": true,
+  "weighted": true,
+  "gate": false,
+  "candidate_sha256": "92a888c148e7323ce7d21d40338d2a7f63e64e10bf119a8d219706ce6b6e2334",
+  "source": {
+    "id": "link__120__HiSN__DiSE",
+    "graph": "HiSN",
+    "model": "DiSE",
+    "graph_folder": "/home/wangying/HiGE_replay_20261213/mini120/work/link/graphs/HiSN",
+    "graph_sha256": "642e238d9a334d5d37b66339c03b55c3a843ac65353d828e08357bc74d04addf",
+    "candidate_sha256": "92a888c148e7323ce7d21d40338d2a7f63e64e10bf119a8d219706ce6b6e2334"
+  },
+  "ensemble_scores_sha256": "4e198751f54c3f31bee67c58c0813025d9da8305b1e1e010eed004e22e4a025c"
+}

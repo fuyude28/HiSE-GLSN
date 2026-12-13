@@ -1,0 +1,12 @@
+{
+  "model": "FON",
+  "states": 434,
+  "active_states": 428,
+  "edges": 1900,
+  "graph_sha256": "a3d528c79769f41a6558fe22242f0241d1c0e5aced4fead20cc4fc0a5307ec7b",
+  "kernel_sha256": "c5cfcd9c093a34bd093ad5837193db5b1246fcaed8ba4d780b48bf19505afed5",
+  "training_contexts": 418,
+  "weighted_training_events": 26947,
+  "build_seconds": 0.40373279999948863,
+  "max_row_error": 2.220446049250313e-16
+}

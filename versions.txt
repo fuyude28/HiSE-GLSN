@@ -1,0 +1,10 @@
+torch==2.7.1+cu128
+torch-geometric==2.7.0
+torch-scatter==2.1.2+pt27cu128
+torch-sparse==0.6.18+pt27cu128
+numpy==1.23.5
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.6.0
+networkx==3.4.2

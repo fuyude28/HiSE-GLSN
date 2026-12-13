@@ -1,0 +1,12 @@
+{
+  "model": "HiSN",
+  "states": 773,
+  "active_states": 637,
+  "edges": 5515,
+  "graph_sha256": "642e238d9a334d5d37b66339c03b55c3a843ac65353d828e08357bc74d04addf",
+  "kernel_sha256": "5d59fd17c8c67b0c1715fa75c9581db88ecdd37633617601e2c707975fe72e0a",
+  "training_contexts": 1144,
+  "weighted_training_events": 26947,
+  "build_seconds": 28.557407199999943,
+  "max_row_error": 4.440892098500626e-16
+}
